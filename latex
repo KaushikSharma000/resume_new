@@ -1,0 +1,287 @@
+
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+	{#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+	\item\small{
+    	{#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+	\begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+  	\textbf{#1} & \textbf{\small #2} \\
+  	\textit{\small#3} & \textit{\small #4} \\
+	\end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+	\item
+	\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+  	\textit{\small#1} & \textit{\small #2} \\
+	\end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+	\item
+	\begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+  	\small#1 & \textbf{\small }\\
+	\end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+	{\Huge \scshape Kaushik Sharma} \\ \vspace{1pt}
+	\small \raisebox{-0.1\height}\faPhone\ +91 8310098134 ~ \href{mailto:kaushiksharma00000@gmail.com}{\raisebox{-0.2\height}{\faEnvelope}\ \underline{kaushiksharma00000@gmail.com}}~
+	\href{https://linkedin.com/in/}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/kaushik-sharma-4a9914283}}
+	\vspace{-8pt}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{\textbf{Education}}
+
+\resumeSubheading
+  {National Institute Of Technology Karnataka, Surathkal}
+  {CGPA: 8.38 }
+  {Bachelor of Technology} 
+  {November 2022 --- June 2026}
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Undergraduate Research Internship}{May 2025 -- July 2025}
+    {Machine Maintenance Prediction }{NIT Karnataka}
+    \resumeItemListStart
+      \resumeItem{Developed a predictive maintenance model for industrial machines using real-world telemetry sensor data.}
+      \resumeItem{Handled 20+ parameters including RMS/Peak Vibration, Bearing/Motor Temperatures, Acoustic Emission, Tool Wear, and RUL.}
+      \resumeItem{ Achieved 91\% accuracy and 0.89 F1-score using Random Forest after extensive preprocessing and feature engineering with pandas.}
+      \resumeItem{Identified top predictors like Tool Wear, Energy Efficiency Index, and Vibration Exposure through feature importance analysis.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\vspace{-10pt}
+
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Industrial Training – Business Operations and Strategic Analysis}{Jun 2024 – Jul 2024}
+    {Coal India Limited}{}
+    \resumeItemListStart
+      \resumeItem{Analyzed large-scale production workflows, workforce coordination, and supply-chain efficiency.}
+      \resumeItem{Proposed process optimization ideas based on data trends, improving planning and resource allocation.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+\vspace{-10pt}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Product \& Customer Research}{August 2024 – December 2024}
+    {MinRent (Rental Platform)}{}
+    \resumeItemListStart
+      \resumeItem{Conducted user and market research across 100+ property owners to identify trust and listing barriers.}
+      \resumeItem{Translated qualitative insights into product features and improved customer onboarding flow.}
+      \resumeItem{Gained hands-on understanding of product-market fit, and customer analytics.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\vspace{-10pt}
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+      
+\vspace{-9pt}
+
+
+
+
+
+\resumeProjectHeading
+   {\textbf{Employee Attrition Prediction} $|$ \emph{Python, scikit-learn, Pandas, XGBoost} $|$ \href{https://github.com/KaushikSharma000/Attrition}{GitHub}}{Dec 2024 -- Feb 2025}
+  \resumeItemListStart
+  \vspace{2pt}
+   \resumeItem{Predicted employee attrition using demographic and job-related data, uncovering key retention drivers.}
+    \vspace{-2pt}
+    \resumeItem{Applied EDA, handled class imbalance, and achieved 85\% accuracy using XGBoost.}
+    \resumeItem{Presented actionable recommendations for HR to improve workforce retention.}
+  \resumeItemListEnd
+
+\vspace{-12pt}
+
+
+\resumeProjectHeading
+  {\textbf{Customers Segmentation} $|$ \emph{Python, scikit-learn, Pandas, Seaborn} $|$ \href{https://github.com/KaushikSharma000/Mall_Customers}{GitHub}}{Feb 2025 -- Apr 2025}
+  \resumeItemListStart
+    \resumeItem{Applied KMeans clustering on spending and demographic data to identify target customer groups.}
+    \resumeItem{Evaluated cluster quality with Silhouette (0.55) and Davies-Bouldin (0.57) metrics.}
+    \resumeItem{Produced data-driven segmentation insights to support personalized marketing strategies.}
+  \resumeItemListEnd
+\vspace{-12pt}
+
+\resumeProjectHeading
+  {\textbf{BigMart Sales Prediction} $|$ \emph{Python, scikit-learn, Pandas, Seaborn} $|$ \href{https://github.com/KaushikSharma000/Big-mart-sales-prediction-analysis}{GitHub}}{Jan 2025 -- Mar 2025}
+  \resumeItemListStart
+    \resumeItem{Built regression models to forecast outlet-level retail sales using product and store features.}
+    \resumeItem{Conducted EDA and feature importance analysis to identify sales drivers, achieving MSE: 0.28 (log-scaled)}
+    \resumeItem{Delivered insights for pricing and inventory optimization.}
+  \resumeItemListEnd
+\vspace{-2pt}
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Skills }
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Languages/Tools}{: Python, C++, SQL, Google Colab} \\
+    \textbf{Libraries/Concepts}{: NumPy, Pandas, Scikit-Learn, Matplotlib, Seaborn} \\
+    \textbf{Relevant Courses}{: Data Wrangling, EDA, ML Modeling, Data Visualization, Business Analytics, Predictive Modeling
+     } \\
+    \textbf{Soft Skills:}{ Problem Solving, Strategic Thinking, Communication, Stakeholder Collaboration} \\
+
+  }}
+\end{itemize}
+\vspace{-16pt}
+
+
+%-----------Achievements-----------
+\section{Achievements }
+\vspace{-4pt}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \resumeItemListStart
+    \resumeItem{Ranked \textbf{635/26800} globally in \textbf{leetcode contest 450} among international participants.}
+    \resumeItem{Attained a peak rating of \textbf{1861} on \textbf{LeetCode}, reflecting strong problem-solving skills.}
+   \resumeItem{Solved 500+ DSA problems on GeeksforGeeks, LeetCode, and Codeforces.}
+   
+
+  \resumeItemListEnd
+\end{itemize}
+\vspace{-16pt}
+
+%-----------Positions of Responsibility-----------
+\section{Positions of Responsibility}
+\vspace{-4pt}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \resumeItemListStart
+  
+    \resumeItem{\textbf{Event Organizer, Artist Forum, NITK Surathkal} \hfill \textit{Apr 2023 – Aug 2024}}
+    \resumeItem{Organized the flagship event \textbf{“Udaan”} featuring art and gaming competitions with 200+ participants.}
+    \resumeItem{Coordinated cross-functional teams for event planning, logistics, and participant engagement, ensuring seamless execution.}
+    
+  \resumeItemListEnd
+
+
+ 
+ %
+%  %-----------Profile Links-----------
+% \section{Profile Links}
+%  \begin{itemize}[leftmargin=0.15in, label={}]
+% 	\resumeItemListStart
+%         \resumeItem {\href{https://www.geeksforgeeks.org/user/equilibrih5qi/}{GeeksforGeeks}}
+%         \resumeItem {\href{https://codeforces.com/profile/equilibriumionic7}{Codeforces}}
+%         \resumeItem {\href{https://leetcode.com/u/Kaushik_Sharma/}{Leetcode}}
+%     	% \resumeItem {\href{https://github.com/KaushikSharma000}{Github}}
+    	
+%   	\resumeItemListEnd
+ \end{itemize}
+ \vspace{-16pt}
+
+%
+
+
+
+\end{document}
+
+
